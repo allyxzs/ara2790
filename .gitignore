@@ -1,0 +1,34 @@
+# Local observation exports and field notes
+*.local.json
+observations/
+field-notes/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
